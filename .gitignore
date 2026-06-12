@@ -1,0 +1,27 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+tfplan
+tfplan.json
+.terraformrc
+terraform.rc
+
+# Sensitive data
+terraform.tfvars
+*.auto.tfvars
+*.pem
+*.pfx
+*.key
+secrets/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
